@@ -1,0 +1,129 @@
+/* JAS Application Styles */
+
+Screen {
+    background: $surface;
+}
+
+Header {
+    background: $primary;
+    color: $text;
+}
+
+Footer {
+    background: $panel;
+}
+
+/* Common Widget Styles */
+
+.title {
+    text-style: bold;
+    color: $primary;
+}
+
+.section-title {
+    text-style: bold;
+    margin: 1 0;
+}
+
+.info-panel {
+    border: solid $primary;
+    padding: 1 2;
+    margin: 1 0;
+}
+
+.task-p0 {
+    color: $error;
+    text-style: bold;
+}
+
+.task-p1 {
+    color: $warning;
+}
+
+.task-p2 {
+    color: $accent;
+}
+
+.status-active {
+    color: $success;
+}
+
+.status-paused {
+    color: $warning;
+}
+
+.status-completed {
+    color: $text-muted;
+}
+
+.welcome-box {
+    width: 60;
+    height: 15;
+    border: solid $primary;
+    content-align: center middle;
+    margin: 2;
+}
+
+/* List Styles */
+
+ListView {
+    border: solid $primary;
+    height: 1fr;
+    min-height: 8;
+    max-height: 1fr;
+}
+
+ListItem {
+    padding: 0 1;
+}
+
+ListItem.--highlight {
+    background: $accent 20%;
+}
+
+/* Form Styles */
+
+Input {
+    margin: 0 0 1 0;
+}
+
+TextArea {
+    margin: 0 0 1 0;
+    height: 10;
+}
+
+Button {
+    margin: 0 1 0 0;
+}
+
+/* Container Styles */
+
+.container {
+    padding: 1 2;
+    height: 100%;
+    min-height: 100%;
+    overflow: hidden;
+}
+
+.buttons-container {
+    margin: 1 0;
+    height: auto;
+}
+
+.detail-panel {
+    border: solid $primary;
+    padding: 1 2;
+    height: 1fr;
+    min-height: 6;
+    overflow: hidden;
+}
+
+.fill {
+    height: 1fr;
+    min-height: 6;
+}
+
+.fill-tight {
+    height: 1fr;
+    min-height: 4;
+}
